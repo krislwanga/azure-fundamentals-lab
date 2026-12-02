@@ -1,23 +1,23 @@
 # Azure Fundamentals Lab
 
-Project Overview
+##Project Overview
 
 This project documents my hands-on learning journey while studying for Microsoft Azure Fundamentals (AZ-900).
 
 The goal of this project is to build practical Azure knowledge through hands-on labs, documentation, architecture diagrams, and GitHub portfolio development.
 
-Learning Objectives 
+##Learning Objectives 
 
-Understand Cloud Computing Concepts
-Understand Azure Architecture and Services
-Learn Azure Compute Services
-Learn Azure Networking Services
-Learn Azure Storage Services
-Learn Azure Identity and Access Management
-Learn Azure Security and Governance
-Understand Azure Cost Management
-Project Status
-Current Status: In Progress
+- Understand Cloud Computing Concepts
+- Understand Azure Architecture and Services
+- Learn Azure Compute Services
+- Learn Azure Networking Services
+- Learn Azure Storage Services
+- Learn Azure Identity and Access Management
+- Learn Azure Security and Governance
+- Understand Azure Cost Management
+- Project Status
+- Current Status: In Progress
 
 Certification Target: Microsoft AZ-900 Azure Fundamentals
 
