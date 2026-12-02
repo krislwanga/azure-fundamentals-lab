@@ -54,3 +54,7 @@ Example: A backup environment can be used if an entire datacenter becomes unavai
 High availability is the ability of a service to remain available with minimal downtime.
 
 Example: Applications can be deployed across multiple regions or availability zones to reduce service interruptions
+
+# Cloud Deployment Models Diagram
+
+<img width="871" height="416" alt="cloud-concepts-diagram" src="https://github.com/user-attachments/assets/5862461e-8e51-467a-8071-e6fef85b68a4" />
