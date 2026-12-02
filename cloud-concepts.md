@@ -1,4 +1,4 @@
-## Cloud Concepts
+# Cloud Concepts
 
 Overview
 
@@ -15,4 +15,42 @@ This document contains notes and hands-on learning from the Cloud Concepts secti
 
 ## Notes
 
-Documentation in progress.
+### What is Cloud Computing?
+
+Cloud computing is the delivery of computing services such as servers, storage, databases, networking, software, and analytics over the Internet.
+
+### Scalability
+
+Scalability is the ability to increase or decrease resources to meet demand.
+
+Example: A company can add more virtual machines when application usage increases.
+
+### Elasticity
+
+Elasticity is the automatic scaling of resources based on real-time demand.
+
+Example: A web application automatically adds resources during high traffic periods and removes them when traffic decreases.
+
+### Agility
+
+Agility is the ability to deploy and configure resources quickly.
+
+Example: A virtual machine can be created in minutes instead of waiting weeks for physical hardware.
+
+### Fault Tolerance
+
+Fault tolerance is the ability of a system to continue operating even when a component fails.
+
+Example: If one server fails, another server continues providing the service.
+
+### Disaster Recovery
+
+Disaster recovery is the ability to recover systems and data after a major outage or disaster.
+
+Example: A backup environment can be used if an entire datacenter becomes unavailable.
+
+### High Availability
+
+High availability is the ability of a service to remain available with minimal downtime.
+
+Example: Applications can be deployed across multiple regions or availability zones to reduce service interruptions
