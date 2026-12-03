@@ -74,6 +74,55 @@ Example:
 
 A cloud provider may operate hundreds of thousands of servers across multiple datacenters. Because resources are purchased in bulk, the cost per unit is significantly lower than that of a small organization managing its own infrastructure.
 
+# Capital Expenditure (CapEx)
+Capital Expenditure (CapEx) is the upfront cost of purchasing and owning physical infrastructure.
+
+Examples:
+
+- Servers
+- Networking Equipment
+- Datacenter Hardware
+- Storage Systems
+  
+Characteristics:
+
+- High initial investment
+- Organization owns the infrastructure
+- Costs decrease over time after purchase
+- Organization is responsible for maintenance
+
+# Operational Expenditure (OpEx)
+
+Operational Expenditure (OpEx) is the ongoing cost of operating services.
+
+Examples:
+
+- Monthly cloud subscriptions
+- Pay-as-you-go cloud services
+
+Characteristics:
+
+- No large upfront investment
+- Pay only for resources used
+- Maintenance is handled by the cloud provider
+- Easier to scale resources as needed
+
+Consumption-Based Model
+
+The consumption-based model allows customers to pay only for the resources they consume.
+
+Key Benefits:
+
+- No upfront costs
+- Flexible pricing
+- Supports scalability
+- Supports elasticity
+- Helps organizations manage costs more efficiently
+
+Example:
+
+A virtual machine can be deployed when needed and deallocated when it is no longer required, reducing unnecessary costs.
+
 # Cloud Deployment Models Diagram
 
 <img width="871" height="416" alt="cloud-concepts-diagram" src="https://github.com/user-attachments/assets/5862461e-8e51-467a-8071-e6fef85b68a4" />
