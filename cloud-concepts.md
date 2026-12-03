@@ -55,6 +55,25 @@ High availability is the ability of a service to remain available with minimal d
 
 Example: Applications can be deployed across multiple regions or availability zones to reduce service interruptions
 
+# Economies of Scale
+
+Economies of scale refer to the cost advantages gained when organizations purchase resources in large quantities.
+
+Large cloud providers can purchase:
+
+- Hardware
+- Datacenter Infrastructure
+- Network Bandwidth
+- Power and Cooling Services
+
+at significantly lower costs than individual organizations.
+
+These savings allow cloud providers to offer computing services at competitive prices while reducing infrastructure costs for customers.
+
+Example:
+
+A cloud provider may operate hundreds of thousands of servers across multiple datacenters. Because resources are purchased in bulk, the cost per unit is significantly lower than that of a small organization managing its own infrastructure.
+
 # Cloud Deployment Models Diagram
 
 <img width="871" height="416" alt="cloud-concepts-diagram" src="https://github.com/user-attachments/assets/5862461e-8e51-467a-8071-e6fef85b68a4" />
