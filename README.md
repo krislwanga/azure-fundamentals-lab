@@ -16,8 +16,19 @@ The goal of this project is to build practical Azure knowledge through hands-on 
 - Learn Azure Identity and Access Management
 - Learn Azure Security and Governance
 - Understand Azure Cost Management
-- Project Status
-- Current Status: In Progress
+- 
+## Project Status
+
+### AZ-900 Study Progress
+Topic                         - Status
+- Cloud Concepts	            -✅ Completed
+- Azure Architecture	        -⬜ Not Started
+- Compute Services	          -⬜ Not Started
+- Networking Services	        -⬜ Not Started
+- Storage Services	          -⬜ Not Started
+- Identity Services	          -⬜ Not Started
+- Security and Governance	    -⬜ Not Started
+- Cost Management	            -⬜ Not Started
 
 ## Certification Target: Microsoft AZ-900 Azure Fundamentals
 
