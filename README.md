@@ -21,8 +21,8 @@ The goal of this project is to build practical Azure knowledge through hands-on 
 
 ### AZ-900 Study Progress
 Topic                         - Status
-- Cloud Concepts	            -🔄 In Progress (Episodes 1-2 Complete)
-- Azure Architecture	        -⬜ Not Started
+- Cloud Concepts	            -✅ Completed
+- Azure Architecture	        -✅ Completed (Episodes 7-8)
 - Compute Services	          -⬜ Not Started
 - Networking Services	        -⬜ Not Started
 - Storage Services	          -⬜ Not Started
