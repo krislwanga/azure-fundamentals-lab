@@ -1,18 +1,65 @@
 # Azure Architecture
 
-## Overview
-
+### Overview
 This document contains notes and hands-on learning from the Azure Architecture and Core Services section of Microsoft Azure Fundamentals (AZ-900).
 
-## Topics Covered
+### Azure Geographies
+Azure geographies are groups of regions that typically preserve data residency and compliance requirements.
 
-- Azure Regions
-- Region Pairs
-- Availability Zones
-- Resource Groups
-- Subscriptions
-- Management Groups
-  
-## Notes
+Examples:
 
-Documentation in progress.
+- United States
+- Europe
+- Asia Pacific
+
+### Azure Regions
+An Azure region is a collection of datacenters deployed within a specific geographic area.
+
+Examples:
+
+- East US
+- West US
+- Central US
+
+### Benefits:
+
+- Reduced latency
+- Data residency options
+- Disaster recovery support
+
+### Availability Zones
+Availability Zones are physically separate datacenters within the same Azure region.
+
+Benefits:
+
+- Increased resiliency
+- High availability
+- Protection against datacenter failures
+
+Example:
+
+A virtual machine can be deployed across multiple availability zones to reduce the impact of outages.
+
+### Azure Resources
+A resource is any manageable item available within Azure.
+
+Examples:
+
+- Virtual Machines
+- Storage Accounts
+- Virtual Networks
+- Databases
+
+### Resource Groups
+A Resource Group is a logical container used to organize and manage Azure resources.
+
+Benefits:
+
+- Simplified management
+- Easier access control
+- Resource organization
+- Cost tracking
+
+Example:
+
+A company may place all resources related to a web application into a single Resource Group.
