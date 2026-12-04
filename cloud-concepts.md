@@ -123,6 +123,73 @@ Example:
 
 A virtual machine can be deployed when needed and deallocated when it is no longer required, reducing unnecessary costs.
 
+# Infrastructure as a Service (IaaS)
+
+Infrastructure as a Service (IaaS) provides virtualized computing resources over the Internet.
+
+## Customer Responsibilities:
+
+- Operating System
+- Applications
+- Data
+- Runtime
+- Security Configuration
+
+## Cloud Provider Responsibilities:
+
+- Physical Servers
+- Networking
+- Storage
+- Datacenter Infrastructure
+
+Example:
+
+Azure Virtual Machines
+
+# Platform as a Service (PaaS)
+
+Platform as a Service (PaaS) provides a platform for developing and deploying applications without managing the underlying infrastructure.
+
+## Customer Responsibilities:
+
+- Applications
+- Data
+
+## Cloud Provider Responsibilities:
+
+- Operating System
+- Runtime
+- Middleware
+- Servers
+- Networking
+- Storage
+
+Example:
+
+Azure App Service
+
+# Software as a Service (SaaS)
+
+Software as a Service (SaaS) provides fully managed applications over the Internet.
+
+## Customer Responsibilities:
+
+- Data
+- User Access
+
+## Cloud Provider Responsibilities:
+
+- Application
+- Runtime
+- Operating System
+- Servers
+- Networking
+- Datacenter
+
+Example:
+
+Microsoft 365
+
 # Cloud Deployment Models Diagram
 
 <img width="871" height="416" alt="cloud-concepts-diagram" src="https://github.com/user-attachments/assets/5862461e-8e51-467a-8071-e6fef85b68a4" />
