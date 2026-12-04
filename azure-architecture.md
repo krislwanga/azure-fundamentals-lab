@@ -63,3 +63,6 @@ Benefits:
 Example:
 
 A company may place all resources related to a web application into a single Resource Group.
+
+<img width="773" height="1512" alt="azure-architecture-diagram" src="https://github.com/user-attachments/assets/54b1d12f-838e-4992-b2a5-5d403887a5e4" />
+
