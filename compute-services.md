@@ -61,7 +61,13 @@ Azure Kubernetes Service provides container orchestration for managing large num
 
 - Automated container management
 - Scalability
-- High availability
+- High Availability
+
+# Azure Compute Services Diagram
+
+<img width="822" height="1232" alt="azure-compute-services-diagram" src="https://github.com/user-attachments/assets/1ca14ea8-9a26-4604-bc32-f5e3d836737f" />
+
+
 
 ### Notes
 Documentation in progress.
