@@ -64,5 +64,27 @@ Example:
 
 A company may place all resources related to a web application into a single Resource Group.
 
+## Azure Marketplace
+Azure Marketplace is an online catalog of applications, services, and solutions that can be deployed into Azure.
+
+Benefits:
+
+- Simplified deployment
+- Pre-configured solutions
+- Third-party vendor offerings
+- Reduced implementation time
+
+Examples:
+
+- Virtual Machines
+- Security Appliances
+- Firewalls
+- Databases
+- Monitoring Solutions
+
+Use Case:
+
+Organizations can search for solutions in Azure Marketplace, configure settings, and deploy resources directly into their Azure environment.
+
 <img width="773" height="1512" alt="azure-architecture-diagram" src="https://github.com/user-attachments/assets/54b1d12f-838e-4992-b2a5-5d403887a5e4" />
 
