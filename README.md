@@ -24,8 +24,9 @@ Topic                         - Status
 - Cloud Concepts	            -✅ Completed
 - Azure Architecture	        -✅ Completed 
 - Compute Services	          -✅ Completed (Episode 9)
-- Networking Services	        -⬜ Not Started
-- Storage Services	          -⬜ Not Started
+- Networking Services	        -🔄 In Progress
+- Storage Services	          -🔄 In Progress
+- IoT Services                -✅ Completed
 - Identity Services	          -⬜ Not Started
 - Security and Governance	    -⬜ Not Started
 - Cost Management	            -⬜ Not Started
