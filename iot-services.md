@@ -60,3 +60,8 @@ IoT Hub = Device Communication
 IoT Central = Managed IoT Solution
 
 Azure Sphere = Secure IoT Devices
+
+# Azure IoT Services Diagram
+
+<img width="752" height="872" alt="azure-iot-services-diagram" src="https://github.com/user-attachments/assets/a329c40b-70d4-4caf-af3d-0500057ae175" />
+
