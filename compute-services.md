@@ -63,6 +63,48 @@ Azure Kubernetes Service provides container orchestration for managing large num
 - Scalability
 - High Availability
 
+## Azure Functions
+Azure Functions is a serverless compute service that runs code in response to events.
+
+Benefits:
+
+- No server management
+- Automatic scaling
+- Pay only when code runs
+
+Use Case:
+
+Automatically process uploaded files or respond to application events.
+
+## Azure Logic Apps
+Azure Logic Apps provides workflow automation using a visual interface.
+
+Benefits:
+
+- Low-code automation
+- Integration with many services
+- Business process automation
+
+Use Case:
+
+Automatically create workflows that connect applications and services.
+
+## Azure Event Grid
+Azure Event Grid is a managed event routing service.
+
+Benefits:
+
+- Event-driven architecture
+- Near real-time processing
+- Integration across Azure services
+
+Use Case:
+
+Route events from Azure services to applications, workflows, or Azure Functions.
+
+### Event Flow Example
+File Uploaded ↓ Event Grid ↓ Azure Function ↓ Process File 
+
 # Azure Compute Services Diagram
 
 <img width="822" height="1232" alt="azure-compute-services-diagram" src="https://github.com/user-attachments/assets/1ca14ea8-9a26-4604-bc32-f5e3d836737f" />
