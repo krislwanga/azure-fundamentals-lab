@@ -86,5 +86,57 @@ Use Case:
 
 Organizations can search for solutions in Azure Marketplace, configure settings, and deploy resources directly into their Azure environment.
 
+# Azure Management Tools
+
+## Azure Portal
+Azure Portal is a web-based interface for managing Azure resources.
+
+Benefits:
+
+- Graphical interface
+- Self-service management
+- Resource monitoring
+- Resource deployment
+
+## Azure CLI
+Azure CLI is a command-line tool for managing Azure resources.
+
+Benefits:
+
+- Automation
+- Scripting
+- Repeatable deployments
+
+## Azure PowerShell
+Azure PowerShell provides Azure management capabilities through PowerShell commands.
+
+Benefits:
+
+- PowerShell integration
+- Automation
+- Administrative management
+
+## Azure Cloud Shell
+Azure Cloud Shell is a browser-based command-line environment.
+
+Benefits:
+
+- No installation required
+- Supports Azure CLI
+- Supports Azure PowerShell
+- Accessible from Azure Portal
+
+Key Takeaway
+
+Azure Portal = Graphical Management
+
+Azure CLI = Command-Line Management
+
+Azure PowerShell = PowerShell Management
+
+Cloud Shell = Browser-Based Management
+
+# Azure Architecture Diagram
+
 <img width="773" height="1512" alt="azure-architecture-diagram" src="https://github.com/user-attachments/assets/54b1d12f-838e-4992-b2a5-5d403887a5e4" />
 
