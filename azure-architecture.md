@@ -136,6 +136,32 @@ Azure PowerShell = PowerShell Management
 
 Cloud Shell = Browser-Based Management
 
+## Azure Advisor
+Azure Advisor is a personalized recommendation service that helps organizations optimize Azure environments.
+
+Azure Advisor analyzes deployed resources and provides actionable recommendations.
+
+### Recommendation Categories
+
+### Cost
+Identifies opportunities to reduce Azure spending.
+
+### Security
+Provides suggestions to improve security posture.
+
+### Reliability
+Recommends improvements to increase availability and resiliency.
+
+### Performance
+Identifies opportunities to improve resource performance.
+
+### Operational Excellence
+Provides recommendations to improve resource management and operational efficiency.
+
+Key Takeaway
+
+Azure Advisor acts as a built-in Azure consultant that helps optimize cost, security, reliability, performance, and operational excellence.
+
 # Azure Architecture Diagram
 
 <img width="773" height="1512" alt="azure-architecture-diagram" src="https://github.com/user-attachments/assets/54b1d12f-838e-4992-b2a5-5d403887a5e4" />
