@@ -82,6 +82,28 @@ Key Takeaway:
 
 Application Security Groups organize resources, while Network Security Groups control traffic.
 
+# User-Defined Routes (UDRs)
+Azure automatically creates system routes that control traffic flow within Virtual Networks.
+
+User-Defined Routes allow administrators to customize or override Azure's default routing behavior.
+
+Benefits:
+
+- Custom traffic paths
+- Security enforcement
+- Traffic inspection
+-Enhanced network control
+
+Use Cases:
+
+- Route traffic through Azure Firewall
+- Route traffic through security appliances
+- Implement custom network architectures
+
+Key Takeaway:
+
+User-Defined Routes allow administrators to override default Azure routes and control how network traffic flows within a Virtual Network.
+
 ### Notes
 
 Documentation in progress.
