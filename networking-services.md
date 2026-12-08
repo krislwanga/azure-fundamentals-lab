@@ -104,6 +104,36 @@ Key Takeaway:
 
 User-Defined Routes allow administrators to override default Azure routes and control how network traffic flows within a Virtual Network.
 
+# Azure Firewall
+Azure Firewall is a managed, cloud-based firewall service that provides centralized network security for Azure resources.
+
+Benefits:
+
+- Built-in high availability
+- Automatic scalability
+- Centralized traffic filtering
+- Security monitoring
+
+Use Cases:
+
+- Control inbound traffic
+- Control outbound traffic
+- Protect Azure workloads
+- Enforce security policies
+
+## Fully Qualified Domain Name (FQDN) Support
+Azure Firewall can create filtering rules based on domain names.
+
+Examples:
+
+- microsoft.com
+- github.com
+- learn.microsoft.com
+
+Key Takeaway:
+
+Azure Firewall provides centralized security and traffic filtering for Azure environments.
+
 ### Notes
 
 Documentation in progress.
