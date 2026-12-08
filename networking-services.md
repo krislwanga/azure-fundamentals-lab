@@ -134,6 +134,39 @@ Key Takeaway:
 
 Azure Firewall provides centralized security and traffic filtering for Azure environments.
 
+# Azure DDoS Protection
+Azure DDoS Protection helps protect Azure resources against Distributed Denial of Service (DDoS) attacks.
+
+A DDoS attack occurs when large volumes of malicious traffic attempt to overwhelm a service and prevent access by legitimate users.
+
+Benefits:
+
+- Automatic attack detection
+- Traffic mitigation
+- Service availability protection
+- Cost protection during attacks
+
+Protection Tiers
+
+Basic
+
+- Included automatically with Azure resources.
+- Provides baseline DDoS protection.
+
+Standard
+
+- Provides enhanced protection and monitoring for Azure Virtual Networks.
+
+Benefits include:
+
+- Attack analytics
+- Attack alerts
+- Advanced mitigation
+
+Key Takeaway:
+
+Azure DDoS Protection helps maintain service availability by detecting and mitigating malicious traffic before it impacts Azure resources.
+
 ### Notes
 
 Documentation in progress.
