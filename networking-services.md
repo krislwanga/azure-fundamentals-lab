@@ -46,5 +46,42 @@ Benefits:
 - High availability
 - Secure application delivery
 
+# Network Security Groups (NSGs)
+Network Security Groups allow administrators to control inbound and outbound traffic for Azure resources.
+
+Benefits:
+
+- Traffic filtering
+- Security enforcement
+- Access control
+
+Examples:
+
+- Allow web traffic (Port 80)
+- Allow HTTPS traffic (Port 443)
+- Block Remote Desktop access (Port 3389)
+
+Key Takeaway:
+
+Network Security Groups act as traffic filtering rules for Azure resources.
+
+# Application Security Groups (ASGs)
+Application Security Groups provide logical groupings of Azure resources.
+
+Benefits:
+
+- Simplified rule management
+- Easier administration
+- Improved organization
+
+Example:
+
+Multiple web servers can be grouped into a single Application Security Group and managed together.
+
+Key Takeaway:
+
+Application Security Groups organize resources, while Network Security Groups control traffic.
+
 ### Notes
+
 Documentation in progress.
