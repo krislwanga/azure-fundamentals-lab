@@ -283,3 +283,53 @@ Blueprint Definition = The Plan
 Blueprint Assignment = Applying the Plan
 
 Modern Alternatives = Deployment Stacks + Template Specs + Bicep
+
+## Azure Security, Privacy, and Compliance
+
+Microsoft provides contractual commitments, documentation, and resources to help organizations understand security, privacy, and compliance responsibilities when using Azure.
+
+### Microsoft Privacy Statement
+
+Explains what personal information Microsoft processes, how that information is processed, and for what purposes.
+
+### Microsoft Product Terms
+
+Defines contractual terms and conditions governing Microsoft products and online services.
+
+Historically, these terms were discussed under Online Services Terms (OST).
+
+### Data Protection Addendum (DPA)
+
+Defines contractual responsibilities between Microsoft and customers regarding data processing, privacy, and security.
+
+### Microsoft Trust Center
+
+Provides information about Microsoft's security, privacy, compliance practices, and commitments.
+
+### Azure Compliance Documentation
+
+Provides information and supporting documentation concerning Azure compliance standards, certifications, and audit reports.
+
+### Sovereign Cloud Environments
+
+Specialized cloud environments designed to address specific government, jurisdictional, or regulatory requirements.
+
+### Real-World Example
+
+An organization planning to store sensitive information in Azure reviews Microsoft's contractual data protection commitments and compliance documentation.
+
+The organization also evaluates its own responsibilities for access control, data protection, and regulatory compliance.
+
+### Key Takeaway
+
+Privacy Statement = Personal Data Processing Information
+
+Product Terms = Service Usage Agreements
+
+DPA = Contractual Data Protection Responsibilities
+
+Trust Center = Security, Privacy, and Compliance Information
+
+Compliance Documentation = Supporting Compliance Evidence
+
+Sovereign Cloud = Specialized Jurisdictional Cloud Environment
