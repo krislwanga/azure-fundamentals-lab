@@ -143,3 +143,51 @@ Spot VMs = Discounted Interruptible Computing
 Azure Hybrid Benefit = Existing License Savings
 
 Pricing Calculator = Cost Estimation
+
+## Azure Cost Management
+
+Azure Cost Management provides centralized tools for monitoring, analyzing, and optimizing Azure spending.
+
+### Key Capabilities
+
+#### Cost Analysis
+
+Allows organizations to review spending across Azure resources, services, subscriptions, and resource groups.
+
+#### Budgets
+
+Allows administrators to establish spending thresholds and monitor costs against financial targets.
+
+#### Cost Alerts
+
+Notifies designated recipients when spending reaches configured thresholds.
+
+Budget alerts do not automatically stop resources or prevent additional charges.
+
+#### Automated Exports
+
+Allows organizations to export cost and usage information for reporting and financial analysis.
+
+### Real-World Example
+
+An organization establishes a monthly Azure budget of $500.
+
+Budget alerts are configured at:
+
+- 50% ($250)
+- 80% ($400)
+- 100% ($500)
+
+The IT department monitors spending and investigates unexpected increases.
+
+### Azure Advisor vs. Azure Cost Management
+
+Azure Advisor provides recommendations for improving Azure environments, including opportunities to reduce costs.
+
+Azure Cost Management provides detailed spending analysis, budgets, alerts, and reporting.
+
+### Key Takeaway
+
+Azure Cost Management = Monitor + Analyze + Budget + Optimize
+
+Azure Advisor = Recommendations for Improvement
