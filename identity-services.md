@@ -55,3 +55,44 @@ Authentication = Verify Identity
 Authorization = Determine Access
 
 Microsoft Entra ID = Manage Identities and Access
+
+## Azure Role-Based Access Control (RBAC)
+
+Azure Role-Based Access Control (RBAC) is an authorization system that manages access to Azure resources.
+
+RBAC allows administrators to assign specific permissions to users, groups, and application identities.
+
+### Key Components
+
+1. Security Principal - Who receives access.
+2. Role Definition - What permissions are granted.
+3. Scope - Where permissions apply.
+
+### Common Built-in Roles
+
+- Owner: Full resource management and access assignment permissions.
+- Contributor: Can manage resources but cannot assign Azure RBAC roles.
+- Reader: Can view resources but cannot modify them.
+
+### RBAC Scope Hierarchy
+
+1. Management Group
+2. Subscription
+3. Resource Group
+4. Individual Resource
+
+### Principle of Least Privilege
+
+Least privilege means granting only the permissions necessary to perform assigned responsibilities.
+
+### Real-World Example
+
+An IT Support Technician receives the Virtual Machine Contributor role for a specific resource group.
+
+The technician can manage virtual machines within that scope without receiving unnecessary administrative permissions across the entire Azure subscription.
+
+### Key Takeaway
+
+Azure RBAC = Who + Role + Scope
+
+RBAC helps organizations manage access securely by assigning appropriate permissions to identities at specific resource scopes.
