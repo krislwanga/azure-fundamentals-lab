@@ -164,5 +164,50 @@ Azure Advisor acts as a built-in Azure consultant that helps optimize cost, secu
 
 # Azure Architecture Diagram
 
+## Microsoft Cloud Adoption Framework for Azure
+
+The Microsoft Cloud Adoption Framework (CAF) provides guidance, tools, best practices, and documentation to help organizations successfully adopt cloud computing.
+
+CAF helps organizations align cloud adoption with business objectives while addressing technical, operational, security, and governance requirements.
+
+### Cloud Adoption Framework Stages
+
+#### Strategy
+Identify business motivations and objectives for cloud adoption.
+
+#### Plan
+Develop a cloud adoption plan, including workloads, timelines, and priorities.
+
+#### Ready
+Prepare the Azure environment for cloud deployment and migration.
+
+#### Adopt
+Migrate existing workloads or develop new cloud solutions.
+
+#### Govern
+Establish policies, compliance requirements, and security standards.
+
+#### Manage
+Monitor, maintain, and optimize cloud resources.
+
+#### Organize
+Define responsibilities, teams, and ownership throughout the cloud adoption process.
+
+### Real-World Example
+
+An organization plans to migrate its on-premises file server to Microsoft Azure.
+
+Using CAF, the organization develops a migration strategy, prepares the Azure environment, migrates resources, establishes security policies, and implements ongoing monitoring and management.
+
+### Key Takeaway
+
+The Cloud Adoption Framework provides a structured roadmap for successful Azure adoption.
+
+Strategy → Plan → Ready → Adopt
+
+Supported by:
+
+Govern + Manage + Organize
+
 <img width="773" height="1512" alt="azure-architecture-diagram" src="https://github.com/user-attachments/assets/54b1d12f-838e-4992-b2a5-5d403887a5e4" />
 
