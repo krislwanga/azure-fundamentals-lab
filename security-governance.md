@@ -122,3 +122,52 @@ RBAC determines what actions users are authorized to perform.
 Resource Locks protect resources against accidental deletion or modification.
 
 Together, they help organizations maintain secure and reliable Azure environments.
+
+## Azure Resource Tags
+
+Azure Resource Tags are name-value pairs used to organize, identify, and manage Azure resources.
+
+Tags provide additional information about resources and help organizations manage their Azure environments.
+
+### Common Tagging Strategies
+
+- Department
+- Environment
+- Project
+- Owner
+- Cost Center
+
+### Example Resource Tags
+
+| Tag Name | Value |
+|----------|-------|
+| Department | IT |
+| Environment | Production |
+| Owner | IT-Team |
+| Project | Website |
+| CostCenter | 1001 |
+
+### Benefits
+
+- Improved resource organization
+- Easier resource identification
+- Cost tracking and reporting
+- Simplified resource management
+- Support for governance standards
+
+### Important Considerations
+
+- Tags consist of name-value pairs.
+- Tags are not automatically inherited by resources.
+- Azure Policy can help enforce tagging requirements.
+- Tags do not provide access control or security protection.
+
+### Real-World Example
+
+An organization assigns Department and CostCenter tags to Azure resources.
+
+Administrators can use these tags to identify resource ownership and analyze cloud spending across departments.
+
+### Key Takeaway
+
+Azure Resource Tags = Organization + Identification + Cost Tracking.
