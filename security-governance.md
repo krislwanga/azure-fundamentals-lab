@@ -235,3 +235,51 @@ Policy Definition = The Rule
 Policy Assignment = Applying the Rule
 
 Policy Initiative = A Collection of Rules
+
+## Azure Blueprints
+
+Azure Blueprints was designed to help organizations create standardized and compliant Azure environments.
+
+Blueprints allowed administrators to package Azure resources, policies, role assignments, and infrastructure templates into reusable definitions.
+
+### Key Components
+
+- Blueprint Definition: The approved infrastructure design.
+- Blueprint Assignment: Applying the blueprint to an Azure subscription.
+- Artifacts: The resources, policies, roles, and templates included in the blueprint.
+
+### Benefits
+
+- Standardized infrastructure deployments
+- Consistent governance
+- Compliance management
+- Reusable environment configurations
+
+### Real-World Example
+
+An organization creates standardized Azure environments for multiple departments.
+
+Each environment follows the same security policies, access requirements, and infrastructure standards.
+
+### Important Service Update
+
+Microsoft has announced that Azure Blueprints will be retired on January 31, 2027.
+
+Recommended replacement technologies include:
+
+- Azure Deployment Stacks
+- Azure Template Specs
+- ARM Templates
+- Bicep
+
+These technologies support standardized infrastructure deployment, versioning, and resource management.
+
+### Key Takeaway
+
+Azure Blueprints = Standardized Azure Environment Design
+
+Blueprint Definition = The Plan
+
+Blueprint Assignment = Applying the Plan
+
+Modern Alternatives = Deployment Stacks + Template Specs + Bicep
