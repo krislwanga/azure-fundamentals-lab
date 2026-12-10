@@ -78,3 +78,47 @@ Applications can securely retrieve authorized secrets using managed identities.
 Azure Key Vault = Secure Storage for Secrets, Keys, and Certificates.
 
 Azure Key Vault supports least privilege, centralized security management, and secure application development.
+
+## Azure Resource Locks
+
+Azure Resource Locks help prevent accidental deletion or modification of important Azure resources.
+
+Resource locks provide an additional layer of protection beyond Role-Based Access Control (RBAC).
+
+### Types of Resource Locks
+
+#### CanNotDelete
+
+- Prevents deletion of protected resources.
+- Authorized users can still modify resources.
+- Helps protect critical infrastructure from accidental removal.
+
+#### ReadOnly
+
+- Prevents modification and deletion through Azure Resource Manager.
+- Allows read operations.
+- Restricts management operations even when users have elevated RBAC permissions.
+
+### Resource Lock Scopes
+
+Resource locks can be applied at:
+
+- Subscription level
+- Resource Group level
+- Individual Resource level
+
+Locks applied at higher scopes are inherited by resources beneath them.
+
+### Real-World Example
+
+An organization applies a CanNotDelete lock to a production resource group containing critical infrastructure.
+
+Even administrators with Owner permissions cannot delete the protected resources until the lock is removed by an authorized user.
+
+### Key Takeaway
+
+RBAC determines what actions users are authorized to perform.
+
+Resource Locks protect resources against accidental deletion or modification.
+
+Together, they help organizations maintain secure and reliable Azure environments.
