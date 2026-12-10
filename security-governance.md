@@ -171,3 +171,67 @@ Administrators can use these tags to identify resource ownership and analyze clo
 ### Key Takeaway
 
 Azure Resource Tags = Organization + Identification + Cost Tracking.
+
+## Azure Policy
+
+Azure Policy is a governance service that helps organizations enforce standards and assess compliance across Azure resources.
+
+Azure Policy evaluates resource properties and configurations against organizational requirements.
+
+### Key Capabilities
+
+- Resource governance
+- Compliance monitoring
+- Security standards enforcement
+- Cost management controls
+- Resource configuration management
+
+### Policy Definitions
+
+A policy definition establishes a rule that Azure resources must follow.
+
+Example:
+
+Only allow virtual machines to be deployed in approved Azure regions.
+
+### Policy Assignments
+
+A policy assignment applies a policy definition to a specific scope.
+
+Examples:
+
+- Management Group
+- Subscription
+- Resource Group
+
+### Policy Initiatives
+
+A policy initiative is a collection of related policy definitions grouped together to achieve a broader governance objective.
+
+Example:
+
+A security initiative may include policies requiring approved regions, mandatory resource tags, and secure storage configurations.
+
+### Azure Policy vs. Azure RBAC
+
+Azure RBAC determines who is authorized to perform actions on Azure resources.
+
+Azure Policy determines whether resources comply with organizational standards.
+
+Even when RBAC grants permission, Azure Policy can restrict actions that violate assigned policies.
+
+### Real-World Example
+
+An organization requires all Azure resources to include a Department tag.
+
+Azure Policy can identify resources missing the required tag or enforce tagging requirements during deployment.
+
+### Key Takeaway
+
+Azure Policy = Resource Governance and Compliance
+
+Policy Definition = The Rule
+
+Policy Assignment = Applying the Rule
+
+Policy Initiative = A Collection of Rules
