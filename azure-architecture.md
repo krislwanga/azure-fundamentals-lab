@@ -209,5 +209,67 @@ Supported by:
 
 Govern + Manage + Organize
 
+## Azure Service Level Agreements (SLAs)
+
+A Service Level Agreement (SLA) is a formal commitment from Microsoft regarding the availability and performance of an Azure service.
+
+SLAs are commonly expressed as percentages representing service availability.
+
+### Common SLA Percentages
+
+| SLA | Approximate Monthly Downtime (30 Days) |
+|-----|----------------------------------------|
+| 99% | 7 hours, 12 minutes |
+| 99.9% | 43 minutes, 12 seconds |
+| 99.95% | 21 minutes, 36 seconds |
+| 99.99% | 4 minutes, 19 seconds |
+| 99.999% | 26 seconds |
+
+These figures represent approximate downtime corresponding to each availability percentage.
+
+### Composite SLA
+
+A Composite SLA represents the combined availability of multiple dependent services.
+
+When an application requires multiple services to function, its overall availability may be lower than the availability of each individual service.
+
+### Composite SLA Example
+
+Service A Availability: 99.9%
+
+Service B Availability: 99.9%
+
+Composite SLA:
+
+0.999 × 0.999 = 0.998001
+
+Combined Availability: 99.8001%
+
+This calculation assumes both services must be available and their failures are independent.
+
+### Improving Availability
+
+Organizations can improve application availability through:
+
+- Redundant resources
+- Availability Zones
+- Multiple application instances
+- Load balancing
+- Disaster recovery planning
+
+### Real-World Example
+
+An organization hosts a business application using multiple Azure services.
+
+The IT team reviews individual service SLAs and calculates the composite availability to determine whether the architecture meets business requirements.
+
+### Key Takeaway
+
+SLA = Service Availability Commitment
+
+Composite SLA = Combined Availability of Dependent Services
+
+Higher Availability Requirements = Greater Need for Resilient Architecture
+
 <img width="773" height="1512" alt="azure-architecture-diagram" src="https://github.com/user-attachments/assets/54b1d12f-838e-4992-b2a5-5d403887a5e4" />
 
