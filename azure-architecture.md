@@ -271,5 +271,56 @@ Composite SLA = Combined Availability of Dependent Services
 
 Higher Availability Requirements = Greater Need for Resilient Architecture
 
+## Azure Service Lifecycle
+
+Azure services and features progress through different lifecycle stages before becoming generally available.
+
+### Private Preview
+
+A service or feature is made available to a limited group of customers for testing and feedback.
+
+Characteristics:
+
+- Limited availability
+- Early testing
+- Feedback collection
+- Features may change
+
+### Public Preview
+
+A service or feature becomes available to a broader audience for evaluation.
+
+Characteristics:
+
+- Wider availability
+- Continued testing and feedback
+- Features may change before final release
+- Support and SLA limitations may apply
+
+### General Availability (GA)
+
+A service or feature is officially released and considered ready for production use.
+
+Characteristics:
+
+- Production-ready release
+- Standard support arrangements generally apply
+- Applicable SLAs may be available
+- Broader customer adoption
+
+### Real-World Example
+
+An organization evaluates a new Azure security feature during Public Preview.
+
+The IT department tests the feature in a nonproduction environment before considering production deployment after General Availability.
+
+### Key Takeaway
+
+Private Preview = Limited Testing
+
+Public Preview = Broader Evaluation
+
+General Availability = Production-Ready Release
+
 <img width="773" height="1512" alt="azure-architecture-diagram" src="https://github.com/user-attachments/assets/54b1d12f-838e-4992-b2a5-5d403887a5e4" />
 
