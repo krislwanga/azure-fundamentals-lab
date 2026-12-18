@@ -44,7 +44,7 @@ At the time of creation, the resource group contained no deployed resources.
 
 ## Screenshot Evidence
 
-Screenshot: azure-resource-group-lab.png
+<img width="1392" height="872" alt="azure-resource-group-lab" src="https://github.com/user-attachments/assets/d03eb9d9-c1d8-4b87-adf3-912b3bec387b" />
 
 ## Skills Demonstrated
 
