@@ -52,7 +52,7 @@ This section documents practical exercises completed in the Microsoft Azure Port
 
 **Lab Status:** ✅ Completed
 
-lab-01-resource-group.md
+[View Lab 01: Azure Resource Group Creation](lab-01-resource-group.md)
 
 Documentation will be added as lab modules are completed.
 
