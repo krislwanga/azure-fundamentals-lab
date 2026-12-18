@@ -35,6 +35,25 @@ Topic                         - Status
 
 Project Documentation
 
+## Hands-On Azure Labs
+
+This section documents practical exercises completed in the Microsoft Azure Portal.
+
+### Lab 01: Azure Resource Group Creation
+
+**Objective:** Create and manage an Azure Resource Group.
+
+**Skills Demonstrated:**
+- Azure Portal navigation
+- Resource group creation
+- Azure subscription management
+- Resource organization
+- Technical documentation
+
+**Lab Status:** ✅ Completed
+
+lab-01-resource-group.md
+
 Documentation will be added as lab modules are completed.
 
 ## Skills Being Developed
